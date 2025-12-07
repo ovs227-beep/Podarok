@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днём Рождения, Братан!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start-screen">
+    <div class="bg-blur"></div>
+
+    <div class="title">С Днём Рождения, Братан!</div>
+
+    <div id="lock" class="lock">
+        <div class="shackle"></div>
+        <div class="body"></div>
+    </div>
+
+    <button id="start-btn">Открыть</button>
+</div>
+
+<div id="puzzle-screen" class="hidden">
+    <div class="app">
+        <h1>Головоломка</h1>
+        <div class="subtitle">Реши 3 загадки, чтобы открыть подарок!</div>
+
+        <div class="puzzle-block">
+            <div class="puzzle-title">Имя</div>
+            <div>Имя начинается на D, содержит М, Т, Р, И, 7 букв.</div>
+            <input type="text" id="input-name" placeholder="Введите имя">
+            <div id="status-name" class="status"></div>
+        </div>
+
+        <div class="puzzle-block">
+            <div class="puzzle-title">Возраст</div>
+            <div>Родился в 1994, сейчас 2025, ДР был.</div>
+            <input type="number" id="input-age" placeholder="Сколько лет?">
+            <div id="status-age" class="status"></div>
+        </div>
+
+        <div class="puzzle-block">
+            <div class="puzzle-title">Дата рождения</div>
+            <div>День 07, месяц 12, год 1994.</div>
+            <input type="text" id="input-birth" placeholder="07.12.1994">
+            <div id="status-birth" class="status"></div>
+        </div>
+
+        <button id="check-btn">Проверить</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
